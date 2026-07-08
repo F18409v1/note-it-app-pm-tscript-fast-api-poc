@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FastAPI + TypeScript POC</title>
+    <style>
+      body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 20px; }
+      form { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+      input, textarea, button { padding: 10px; font-size: 16px; }
+      button { cursor: pointer; }
+      ul { padding-left: 20px; }
+    </style>
+  </head>
+  <body>
+    <h1>Simple Notes App</h1>
+    <p>Type a note and send it to the FastAPI backend.</p>
+
+    <form id="noteForm">
+      <input id="title" placeholder="Title" required />
+      <textarea id="message" placeholder="Message" rows="4" required></textarea>
+      <button type="submit">Save Note</button>
+    </form>
+
+    <h2>Saved Notes</h2>
+    <ul id="notesList"></ul>
+
+    <script src="./dist/main.js"></script>
+  </body>
+</html>
